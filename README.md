@@ -6,21 +6,30 @@
 
 **Find accessibility issues, trace them to your code, and check that your fixes work.**
 
-[Visit A11yGenius](https://a11ygenius.com) · [Get the MCP server](https://www.npmjs.com/package/@a11ygenius/mcp)
+[Visit A11yGenius](https://a11ygenius.com) · [CLI on npm](https://www.npmjs.com/package/@a11ygenius/cli) · [MCP on npm](https://www.npmjs.com/package/@a11ygenius/mcp)
 
 </div>
 
-## Check a website
+## Check your code
 
-Run a WCAG audit in [A11yGenius](https://a11ygenius.com). Review the affected elements, work through the findings, then run the audit again to see what changed.
+Run this from a project with Node.js 22 or later. Source checks run locally for free, without an API key.
 
-## Check a local build with your coding agent
+```sh
+npx -y @a11ygenius/cli audit ./src
+```
 
-Connect [@a11ygenius/mcp](https://www.npmjs.com/package/@a11ygenius/mcp) to Claude Code, Cursor, or another MCP client. Follow the package setup guide, start your app, then try this prompt.
+| Tool | What you can do |
+| --- | --- |
+| [Command line](https://github.com/a11ygenius/cli) | Find issues in source files, export JSON and set severity thresholds. |
+| [GitHub Action](https://github.com/a11ygenius/accessibility-action) | Compare pull requests with the base branch and flag new findings on affected lines. |
+| [Agent plugins](https://github.com/a11ygenius/agent-plugins) | Connect Claude Code, Codex, Gemini CLI or Antigravity to A11yGenius. |
+| [Local MCP server](https://www.npmjs.com/package/@a11ygenius/mcp) | Ask a coding agent to check source files or just your Git changes. |
 
-> Scan http://localhost:3000 for accessibility issues. Show me where the first issue comes from in my code, suggest a fix, and wait for my approval before editing.
+## Verify a fix
 
-After the change, ask your agent to scan the page again. Test the interaction with a keyboard and screen reader, too.
+Run a browser audit in [A11yGenius](https://a11ygenius.com), review the affected elements, then repeat the audit after your changes. Test keyboard navigation and screen reader behavior, too.
+
+Hosted audits require an eligible plan. Dashboard pairing and hosted tools may be restricted during early access.
 
 ---
 
