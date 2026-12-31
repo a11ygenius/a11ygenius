@@ -29,7 +29,7 @@ npx -y @a11ygenius/cli audit ./src
 
 Run a browser audit in [A11yGenius](https://a11ygenius.com), review the affected elements, then repeat the audit after your changes. Test keyboard navigation and screen reader behavior, too.
 
-Hosted audits require an eligible plan. Dashboard pairing and hosted tools may be restricted during early access.
+Hosted audits need an A11yGenius account. Free includes 25 pages a month. Pro raises that to 250 and adds AI fix suggestions and the full MCP toolset.
 
 ---
 
